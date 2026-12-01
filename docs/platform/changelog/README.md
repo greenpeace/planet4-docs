@@ -10,6 +10,16 @@ description: >-
 Items with a 🔑 icon are not enabled by default, but instead they are released with an admin option (feature flag) to opt-in.
 {% endhint %}
 
+## 26.23.0 - 2026-12-01
+
+### Features
+
+- [PLANET-8369](https://greenpeace-planet4.atlassian.net//browse/PLANET-8369) - Cover block: Restore gradient overlay option
+- [PLANET-8364](https://greenpeace-planet4.atlassian.net//browse/PLANET-8364) - Search page: refactor filters to work even without ElasticSearch
+- [PLANET-8356](https://greenpeace-planet4.atlassian.net//browse/PLANET-8356) - Revamp structured data json-ld schema
+- [PLANET-8354](https://greenpeace-planet4.atlassian.net//browse/PLANET-8354) - Enable Table of Contents on Posts
+- [PLANET-8240](https://greenpeace-planet4.atlassian.net//browse/PLANET-8240) - Actions List accessibility: resolve the nested structure for carousel cards
+
 ## 26.22.1 - 2026-11-18
 
 ### Bug Fixes
