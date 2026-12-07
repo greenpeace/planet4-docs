@@ -10,6 +10,18 @@ description: >-
 Items with a 🔑 icon are not enabled by default, but instead they are released with an admin option (feature flag) to opt-in.
 {% endhint %}
 
+## 26.24.0 - 2026-12-07
+
+### Features
+
+- [PLANET-8375](https://greenpeace-planet4.atlassian.net//browse/PLANET-8375) - Listing pages: add static placeholder for lazy-loading Posts
+- [PLANET-8355](https://greenpeace-planet4.atlassian.net//browse/PLANET-8355) - Open Graph: add suggested character limit indicators
+- [PLANET-8336](https://greenpeace-planet4.atlassian.net//browse/PLANET-8336) - Open Graph: Bluesky/X should not use the excerpt when sharing
+- [PLANET-8335](https://greenpeace-planet4.atlassian.net//browse/PLANET-8335) - Add a SERP snippet preview in SEO sidebar
+- [PLANET-8285](https://greenpeace-planet4.atlassian.net//browse/PLANET-8285) - Retain minimal native styling for the Details Block
+- [PLANET-8266](https://greenpeace-planet4.atlassian.net//browse/PLANET-8266) - Accordion block: phase out P4 block in favor of WP built-in version
+- [PLANET-8242](https://greenpeace-planet4.atlassian.net//browse/PLANET-8242) - Footer accessibility: Identify the selected country in the footer menu
+
 ## 26.23.0 - 2026-12-01
 
 ### Features
