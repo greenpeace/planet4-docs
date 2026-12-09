@@ -14,6 +14,17 @@ Items with a 🔑 icon are not enabled by default, but instead they are released
 
 ### Bug Fixes
 
+- [PLANET-8402](https://greenpeace-planet4.atlassian.net//browse/PLANET-8402) - Accordion block: Add item button doesn't work
+- [PLANET-8401](https://greenpeace-planet4.atlassian.net//browse/PLANET-8401) - Table of Contents block picks up Accordion, Posts List and Actions List headings
+
+### Infrastructure
+
+- [PLANET-8403](https://greenpeace-planet4.atlassian.net//browse/PLANET-8403) - Upgrade Redis to v7.2.5
+
+## 26.24.1 - 2026-12-09
+
+### Bug Fixes
+
 - [PLANET-8402](https://greenpeace-planet4.atlassian.net//browse/PLANET-8402) - Accordion block: "Add item" button doesn't work
 - [PLANET-8401](https://greenpeace-planet4.atlassian.net//browse/PLANET-8401) - Table of Contents block picks up Accordion, Posts List and Actions List headings
 
